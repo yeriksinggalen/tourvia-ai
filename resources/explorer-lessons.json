@@ -1,0 +1,132 @@
+{
+    "concepts": [
+        {
+            "label": "Kecerdasan artifisial",
+            "title": "Bagaimana sistem menghasilkan keputusan?",
+            "body": "Sistem AI menerima masukan dan menggunakan inferensi untuk menghasilkan prediksi, konten, rekomendasi, atau keputusan demi tujuan tertentu. Tingkat otonomi dan kemampuan beradaptasinya dapat berbeda.",
+            "example": "Asisten perjalanan memperkirakan atraksi yang relevan dari minat dan konteks. Daftar alfabetis yang sama untuk setiap pengunjung tidak menunjukkan inferensi semacam itu.",
+            "check": "Siapa yang menentukan arti “relevan” dan siapa yang dapat mengoreksi hasilnya?",
+            "source": "https://www.oecd.org/en/publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_623da898-en.html"
+        },
+        {
+            "label": "Machine learning",
+            "title": "Pola dari contoh",
+            "body": "Pembelajaran mesin adalah pendekatan AI yang menyesuaikan model menggunakan data. Kita perlu menguji kemampuannya pada contoh yang tidak digunakan saat pelatihan.",
+            "example": "Model mempelajari hubungan antara hari libur, cuaca, dan kunjungan. Pengelola menguji prediksinya pada periode yang lebih baru.",
+            "check": "Apakah data pelatihan juga mencakup musim sepi?"
+        },
+        {
+            "label": "Deep learning",
+            "title": "Representasi bertingkat",
+            "body": "Pembelajaran mendalam menggunakan jaringan saraf berlapis untuk mempelajari representasi. Kebutuhan contoh dan komputasinya bergantung pada tugas dan model.",
+            "example": "Model pengenal foto dapat memadukan pola warna, tepi, dan bentuk untuk membedakan sawah dari hutan. Foto lokasi yang sama di dua set data bisa membuat evaluasi terlalu optimistis.",
+            "check": "Bagaimana kinerjanya pada lokasi yang belum pernah difoto saat pelatihan?"
+        },
+        {
+            "label": "AI generatif",
+            "title": "Menghasilkan konten baru",
+            "body": "Model generatif mempelajari pola untuk menghasilkan teks, citra, atau keluaran lain. Sistem generatif modern sering menggunakan deep learning. Jenis keluaran dan teknik pembelajaran merupakan dua dimensi berbeda.",
+            "example": "Asisten menyusun narasi perjalanan dari jadwal resmi. Jawaban yang terdengar lancar masih perlu diperiksa terhadap jadwal sumber.",
+            "check": "Bagaimana asisten merespons jika jam buka tidak tersedia?"
+        }
+    ],
+    "timeline": [
+        {
+            "label": "1956",
+            "title": "Lokakarya Dartmouth",
+            "body": "Pertemuan musim panas di Dartmouth membantu membentuk AI sebagai bidang penelitian. Salah satu gagasan dasarnya ialah menjelaskan aspek kecerdasan dengan cukup tepat agar dapat disimulasikan.",
+            "example": "Coba nyatakan syarat untuk menyusun rute wisata sebagai serangkaian aturan yang bisa diuji.",
+            "source": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
+        },
+        {
+            "label": "1997",
+            "title": "Deep Blue dan pencarian langkah",
+            "body": "Deep Blue dari IBM memenangi pertandingan catur melawan Garry Kasparov. Pencarian langkah dan evaluasi posisi membantu sistem memilih tindakan dalam ruang kemungkinan yang besar.",
+            "example": "Dalam penyusunan rute, setiap pilihan kunjungan juga mengubah waktu yang tersedia untuk langkah berikutnya.",
+            "source": "https://www.ibm.com/history/deep-blue"
+        },
+        {
+            "label": "2016",
+            "title": "AlphaGo memadukan pembelajaran dan pencarian",
+            "body": "AlphaGo mengalahkan Lee Sedol dalam pertandingan Go. Jaringan saraf membantu menilai posisi dan memandu pencarian kemungkinan langkah.",
+            "example": "Sebagai analogi, sistem dapat mengurutkan calon atraksi sebelum perencana memeriksa kombinasi rute yang layak.",
+            "source": "https://deepmind.google/research/alphago/"
+        },
+        {
+            "label": "2017",
+            "title": "Arsitektur Transformer",
+            "body": "Vaswani dan rekan memperkenalkan arsitektur yang mengandalkan mekanisme attention untuk mengolah hubungan dalam urutan, termasuk pada penerjemahan.",
+            "example": "Konteks kalimat membantu membedakan “jalan menuju pasar” dan “jalan-jalan di pasar” dalam ulasan.",
+            "source": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+            "label": "2020",
+            "title": "Retrieval-Augmented Generation",
+            "body": "Lewis dan rekan menggabungkan pencarian dokumen dengan model generatif untuk tugas bahasa yang memerlukan pengetahuan.",
+            "example": "Asisten wisata dapat mengambil aturan kunjungan dari dokumen destinasi sebelum menyusun jawaban. Kesesuaian jawaban dengan dokumen tetap perlu diperiksa.",
+            "source": "https://arxiv.org/abs/2005.11401"
+        }
+    ],
+    "paradigms": [
+        {
+            "label": "Simbolik",
+            "title": "Pengetahuan sebagai aturan",
+            "body": "Pengetahuan dinyatakan sebagai fakta dan aturan eksplisit. Mesin inferensi menerapkan aturan yang sesuai dengan kondisi yang diketahui.",
+            "example": "Jika sanggar sudah penuh, keluarkan sanggar dari daftar pilihan. Aturan mudah diperiksa tetapi harus diperbarui saat kebijakan berubah.",
+            "check": "Apa yang terjadi bila dua aturan bertentangan?"
+        },
+        {
+            "label": "Berbasis data",
+            "title": "Belajar dari riwayat",
+            "body": "Parameter model dipelajari dari contoh. Kualitas perkiraan bergantung pada cakupan dan kesesuaian data pelatihan.",
+            "example": "Model memperkirakan minat wisatawan dari pilihan terdahulu. Atraksi baru berisiko jarang muncul bila belum memiliki riwayat.",
+            "check": "Apakah klik selalu berarti wisatawan puas?"
+        },
+        {
+            "label": "Hibrida",
+            "title": "Kombinasi aturan dan model",
+            "body": "Aturan dapat membatasi pilihan sebelum model terlatih mengurutkan kandidat. Uji kepatuhan aturan dan kualitas urutan secara terpisah.",
+            "example": "Pengelola menyaring kegiatan yang tutup, lalu model terlatih mengurutkan pilihan yang masih tersedia. Simulasi 1.6 memakai bobot manual sehingga tidak memerlukan model terlatih.",
+            "check": "Bagian mana yang salah bila kegiatan yang tutup tetap direkomendasikan?"
+        }
+    ],
+    "system": [
+        {
+            "label": "Wisatawan",
+            "title": "Minat dan batas perjalanan",
+            "body": "Calon pengunjung memilih pengalaman yang diinginkan, waktu yang tersedia, dan batas biaya. Tahap ini membentuk permintaan wisata.",
+            "example": "Masukan yang diperlukan hanya preferensi dan batas perjalanan. Nama atau identitas pribadi tidak diperlukan untuk simulasi ini."
+        },
+        {
+            "label": "Perantara",
+            "title": "Penyaringan informasi",
+            "body": "Agen atau portal mempertemukan permintaan wisatawan dengan penawaran penyedia jasa. Cara mengurutkan hasil ikut memengaruhi tempat yang dilihat pengunjung.",
+            "example": "Portal memeriksa biaya dan durasi sebelum mengurutkan kegiatan menurut bobot minat."
+        },
+        {
+            "label": "Destinasi",
+            "title": "Layanan dan kapasitas lokal",
+            "body": "Pemandu, pengelola, perajin, dan penyedia transportasi menentukan layanan yang benar-benar dapat diberikan.",
+            "example": "Pengelola perlu memeriksa kapasitas sanggar dan status jalur. Keduanya belum dicatat pada dataset latihan."
+        },
+        {
+            "label": "Umpan balik",
+            "title": "Pengalaman kembali menjadi masukan",
+            "body": "Setelah kunjungan, wisatawan dapat melaporkan kepuasan atau hambatan. Pengelola memutuskan perubahan layanan dan mengoreksi informasi yang keliru.",
+            "example": "Bila muncul keluhan mengenai kepadatan, periksa waktu kunjungan dan kapasitas sebelum mengubah nilai ketenangan."
+        }
+    ],
+    "fields": [
+        {"label":"Data kunjungan","title":"Kapan jumlah pengunjung berubah?","body":"Hubungkan deret waktu tiket dengan kalender kegiatan. Periksa kelengkapan tanggal sebelum membandingkan prediksi dengan jumlah aktual.","example":"Pertanyaan evaluasi yang relevan ialah seberapa besar kesalahan prediksi pada bulan berikutnya.","chapters":["tourism-data-hub","tourism-ml-lab","tourism-forecast"]},
+        {"label":"Bahasa dan opini","title":"Apa yang dirasakan pengunjung?","body":"Hubungkan ulasan dengan aspek pengalaman seperti akses atau layanan. Satu ulasan dapat memuat beberapa penilaian yang berbeda.","example":"Pisahkan sentimen tentang antrean dari penilaian pemandangan. Bandingkan dengan anotasi manusia.","chapters":["tourism-nlp","tourism-sentiment","generative-tourism-ai"]},
+        {"label":"Citra dan ruang","title":"Di mana atraksi berada?","body":"Hubungkan foto dengan lokasi dan waktu pengambilan. Pengenalan objek di foto menjawab pertanyaan yang berbeda dari pemetaan pola spasial.","example":"Peta jalur memerlukan koordinat yang tervalidasi. Label foto air terjun saja belum menunjukkan akses ke lokasi.","chapters":["deep-learning-lab","tourism-vision","tourism-geoai"]},
+        {"label":"Pilihan wisatawan","title":"Apa yang relevan bagi pengunjung?","body":"Hubungkan profil minat, katalog kegiatan, dan konteks perjalanan. Informasi dari perangkat atau sistem tiket perlu dikumpulkan sesuai tujuan.","example":"Periksa apakah saran memenuhi kebutuhan pengunjung baru dan apakah materi promosi sesuai dengan layanan sebenarnya.","chapters":["smart-destination","travel-recommender","tourism-marketing-ai"]},
+        {"label":"Tata kelola","title":"Siapa yang menerima dampak?","body":"Hubungkan distribusi kunjungan dengan daya dukung dan dampaknya bagi warga. Pertimbangkan siapa yang dapat menggugat atau memperbaiki keputusan.","example":"Periksa apakah sistem terus mengarahkan wisatawan ke satu lokasi ketika kegiatan alternatif tersedia.","chapters":["sustainable-tourism-ai","responsible-ai"]}
+    ],
+    "risks": [
+        {"label":"Personalisasi","title":"Saran yang lebih relevan","body":"Preferensi membantu mempersempit pilihan. Penyimpanan riwayat yang terlalu rinci bisa mengungkap pola perjalanan pengguna.","example":"Gunakan bobot yang diisi secara sukarela dan batasi penyimpanan data. Periksa kolom apa saja yang benar-benar diperlukan.","check":"Apakah rekomendasi masih bisa dibuat tanpa identitas wisatawan?"},
+        {"label":"Pemerataan","title":"Kunjungan yang lebih tersebar","body":"Saran alternatif dapat membantu usaha lokal. Ketergantungan pada jumlah klik dapat menguatkan popularitas lokasi yang sudah sering muncul.","example":"Bandingkan frekuensi kemunculan kegiatan baru dengan kegiatan lama pada profil minat yang setara.","check":"Apakah perbedaan paparan disebabkan kualitas, harga, atau riwayat promosi?"},
+        {"label":"Kapasitas","title":"Pengelolaan arus wisatawan","body":"Saran waktu berkunjung dapat mengurangi antrean. Data kapasitas yang terlambat diperbarui dapat mengarahkan terlalu banyak pengunjung ke lokasi yang sama.","example":"Cantumkan waktu pembaruan data. Beri pengelola cara menghentikan rekomendasi ketika kuota berubah.","check":"Siapa yang mengonfirmasi ketersediaan sebelum wisatawan berangkat?"},
+        {"label":"Asisten virtual","title":"Informasi yang mudah dijangkau","body":"Asisten dapat membantu menjelaskan layanan dalam bahasa pengunjung. Jawaban mengenai tarif atau akses yang kurang tepat dapat merugikan pengguna.","example":"Tautkan sumber resmi, tampilkan tanggal pembaruan, dan arahkan pertanyaan yang belum terjawab ke pengelola.","check":"Bagaimana pengguna membedakan informasi terverifikasi dan jawaban yang belum pasti?"}
+    ]
+}

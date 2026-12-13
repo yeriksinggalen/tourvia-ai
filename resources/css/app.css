@@ -1,0 +1,341 @@
+@import 'tailwindcss';
+@source '../views';
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+:root {
+    --ink: #14253e;
+    --muted: #53637a;
+    --line: #dfe5ed;
+    --orange: #fb6414;
+    --rust: #c04906;
+    --accent: var(--rust);
+}
+body {
+    background: #f7f9fc;
+    color: var(--ink);
+    font: 500 15px/1.6 var(--font-sans);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1 }
+.wrap { width: min(1200px, 88%); margin-inline: auto }
+h1, h2, h3 { font-weight: 800; line-height: 1.3; letter-spacing: -.035em }
+strong { color: var(--orange); font-weight: 800 }
+button, select { cursor: pointer }
+button, a { transition: color .18s, background-color .18s, border-color .18s }
+:focus-visible { outline: 3px solid #3786dc; outline-offset: 3px }
+.icon { width: 20px; height: 20px; flex: none }
+.skip { position: absolute; top: -80px; background: white; padding: 12px; z-index: 5 }
+.skip:focus { top: 8px; left: 8px }
+header { position: relative; z-index: 3; border-bottom: 1px solid #e9ecf0; background: white }
+.topbar, .brand, #navigation, .github, .actions, .btn, .shelves, .shelves button, .tools, .control, .views,
+.catalog-heading, .card-foot, .status, .access, .breadcrumb, .text-link, .pager a {
+    display: flex;
+    align-items: center;
+}
+.topbar { height: 76px; justify-content: space-between; gap: 22px }
+.brand { gap: 9px; font-size: 22px; font-weight: 800; letter-spacing: -.035em; white-space: nowrap; width: fit-content }
+.brand img { width: 38px }
+#navigation { gap: clamp(20px, 2.5vw, 39px); height: 100% }
+#navigation a { position: relative; display: grid; align-items: center; font-size: 14px; font-weight: 600; height: 100% }
+#navigation a[aria-current], #navigation a:hover, .breadcrumb a:hover, footer nav a:hover, .pager a:hover { color: var(--rust) }
+#navigation a[aria-current]::after { content: ''; position: absolute; bottom: 0; width: 100%; height: 3px; background: var(--orange); border-radius: 4px }
+.github, .btn {
+    justify-content: center;
+    gap: 10px;
+    padding: 0 19px;
+    height: 45px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #d5dce4;
+    font-weight: 700;
+    font-size: 14px;
+    width: fit-content;
+}
+.github { height: 39px; padding-inline: 14px; gap: 8px }
+.github .icon:last-child, footer .icon { width: 15px; height: 15px }
+#menu { display: none }
+.github:hover, .btn:hover, .shelves button:hover { color: var(--rust); background: #fff5eb; border-color: #ffc098 }
+.primary { color: white; background: #ed590b; border-color: transparent; box-shadow: 0 3px 7px #ed590b22 }
+.primary:hover { background: #c44808; color: white; border-color: transparent }
+
+/* The artwork and the SVG network share one coordinate system. */
+.hero { position: relative; overflow: hidden; background: #fffdf9; border-bottom: 1px solid #e7ebef; isolation: isolate }
+.landscape { position: absolute; inset: 0 0 0 auto; width: max(68%, 880px); z-index: -1; mask-image: linear-gradient(90deg, transparent 1%, black 29%) }
+.landscape img, .landscape svg { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 43% }
+.landscape svg { height: auto; top: 43%; transform: translateY(-43%) }
+.chip { filter: drop-shadow(1px 4px 7px #9b521933) }
+.hero-copy { padding-block: clamp(35px, 3.1vw, 54px); width: 48% }
+.hero h1 { font-size: clamp(50px, 4.35vw, 68px); line-height: 1.08; letter-spacing: -.045em }
+.tagline { margin-top: 5px; font-size: clamp(21px, 1.72vw, 27px); line-height: 1.4; letter-spacing: -.035em; font-weight: 700 }
+.book-title { margin: 22px 0 15px; padding-left: 14px; border-left: 3px solid var(--orange) }
+.book-title h2 { font-size: 17px; letter-spacing: -.018em; font-weight: 700 }
+.book-title p { margin-top: 3px; color: var(--muted); font-size: 15px }
+.intro { color: #47586e; max-width: 490px; line-height: 1.75; text-wrap: pretty }
+.actions { gap: 13px; margin-top: 23px }
+.actions .icon { width: 18px }
+#catalog { padding-block: 34px 60px }
+.breadcrumb + #catalog { padding-top: 0 }
+.catalog-heading { justify-content: space-between; margin-bottom: 19px; gap: 12px }
+#heading { font-size: 26px }
+#count { background: #ffeadb; color: #b74306; border-radius: 20px; padding: 2px 10px; font-size: 14px; font-weight: 800 }
+.shelves { gap: 6px }
+.shelves button { height: 37px; gap: 8px; border-radius: 8px; padding: 0 11px; font-size: 14px; color: var(--muted); font-weight: 600 }
+.shelves .icon { width: 18px }
+.shelves button[aria-pressed=true] { background: #ffeadb; color: var(--rust) }
+.tools { gap: 14px; margin-bottom: 23px }
+.control, .views {
+    background: white;
+    height: 47px;
+    border-radius: 10px;
+    border: 1px solid #d9e0e9;
+    font-size: 14px;
+    box-shadow: 0 1px 2px #172a4605;
+}
+.control { position: relative; color: var(--muted) }
+.control:focus-within { border-color: #f88238; box-shadow: 0 0 0 3px #ff863622 }
+.control input, .control select { outline: none; width: 100%; min-width: 0; height: 100%; padding: 0 14px 0 45px; color: var(--ink) }
+.control .icon { position: absolute; left: 15px; pointer-events: none }
+.search { flex: 1; color: #75849a }
+.search input::placeholder { color: #788597 }
+.filter { width: 224px }
+.filter select { appearance: none; padding-right: 35px; text-overflow: ellipsis; font-weight: 600 }
+.filter .icon:last-child { left: auto; right: 12px; width: 17px }
+.views { padding: 4px; gap: 3px }
+.views button { width: 40px; height: 100%; display: grid; place-items: center; color: var(--muted); border-radius: 7px }
+.views button:hover { background: #f3f6fa }
+.views button[aria-pressed=true] { background: var(--orange); color: white }
+#cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; grid-auto-rows: 1fr }
+.orange { --accent: #e9570b }
+.teal { --accent: #008779 }
+.blue { --accent: #2968db }
+.purple { --accent: #7942cd }
+.rose { --accent: #cf3c70 }
+.cyan { --accent: #087ea1 }
+.indigo { --accent: #515ad7 }
+.amber { --accent: #bc6304 }
+.pink { --accent: #bc388c }
+.sky { --accent: #0877c0 }
+.violet { --accent: #9141be }
+.emerald { --accent: #008563 }
+.coral { --accent: #d44b38 }
+.green { --accent: #398221 }
+.slate { --accent: #435e95 }
+.card, .panel {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    box-shadow: 0 3px 9px #14253e05, 0 1px 2px #14253e03;
+}
+.card {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto 1fr auto;
+    gap: 14px;
+    padding: 22px 23px 17px;
+    transition: transform .22s, box-shadow .22s, border-color .22s;
+}
+.card:hover, .card:focus-within {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--accent) 40%, white);
+    box-shadow: 0 10px 24px #14253e0d;
+}
+.badge {
+    background: color-mix(in srgb, var(--accent) 10%, white);
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 15px;
+    color: var(--accent);
+    flex: none;
+}
+.badge .icon { height: 58%; width: 58%; stroke-width: 1.65 }
+.summary { align-self: center }
+.chapter { color: color-mix(in srgb, var(--accent) 87%, black); font-size: 11.5px; letter-spacing: .105em; font-weight: 800; text-transform: uppercase }
+.card h3 { font-size: clamp(18px, 1.43vw, 21px); letter-spacing: -.03em; margin-top: 3px }
+.pin { position: relative; align-self: start; display: grid; place-items: center; width: 36px; height: 36px; margin: -5px -8px 0 0; border-radius: 9px; color: #75849a; z-index: 1 }
+.pin .icon { height: 22px; width: 22px }
+.pin:hover, .pin[aria-pressed=true] { color: var(--orange); background: #fff5ed }
+.pin[aria-pressed=true] .icon { fill: currentColor }
+.card > p { grid-column: 1/-1; color: var(--muted); font-size: 14px; line-height: 1.65 }
+.card-foot { grid-column: 1/-1; justify-content: space-between; gap: 6px; padding-top: 14px; border-top: 1px solid #edf0f4; flex-wrap: wrap }
+.status { font-size: 11.5px; font-weight: 600; gap: 7px; color: var(--muted) }
+.status::before { content: ''; display: inline-block; width: 7px; height: 7px; background: #f6a42e; border-radius: 50% }
+.access, .text-link { gap: 8px; color: var(--rust); font-size: 13px; font-weight: 700 }
+.access::after { content: ''; position: absolute; inset: 0; border-radius: 16px }
+.access .icon, .text-link .icon { width: 17px; transition: transform .2s; stroke-width: 2 }
+.card:hover .access .icon, .text-link:hover .icon { transform: translateX(3px) }
+#cards.list { grid-template-columns: 1fr; gap: 12px; grid-auto-rows: auto }
+.list .card { grid-template-columns: auto minmax(200px, 1.2fr) 2fr auto auto; grid-template-rows: auto; align-items: center; padding-block: 18px; gap: 20px }
+.list .card p, .list .card-foot { grid-column: auto }
+.list .card-foot { flex-direction: column-reverse; align-items: end; padding: 0; border: none }
+.list .pin { order: 1; align-self: center; margin-top: 0 }
+#empty { text-align: center; padding: 66px 0 }
+#empty h3 { font-size: 21px }
+#empty p { color: var(--muted); margin: 8px 0 19px }
+#empty .btn { margin: auto }
+#notice:not(:empty) { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 5; background: var(--ink); color: white; padding: 12px 20px; border-radius: 12px; font-size: 14px; width: max-content; max-width: 90% }
+
+/* Chapter and information pages */
+.breadcrumb { padding-block: 26px; color: var(--muted); font-size: 13px; flex-wrap: wrap; gap: 6px 12px }
+.breadcrumb > * + *::before { content: '/'; padding-right: 12px; color: #96a1b1 }
+.breadcrumb span { font-weight: 700; color: var(--ink) }
+.detail { padding-bottom: 58px }
+.panel { padding: 30px; line-height: 1.8 }
+.module-title { display: flex; align-items: center; gap: 22px; margin-bottom: 22px }
+.module-title .badge { width: 86px; height: 86px; border-radius: 22px }
+.module-title .pin { margin-left: auto }
+.detail h1 { margin: 4px 0; font-size: clamp(29px, 3vw, 40px) }
+.detail h2 { font-size: 21px; margin-bottom: 12px }
+.detail p, .features ul { color: var(--muted) }
+.detail .status { margin-bottom: 12px; font-size: 13px }
+.detail-grid { display: grid; grid-template-columns: 1fr 1.85fr; align-items: start; gap: 22px }
+.detail h2:not(:first-child) { margin-top: 26px }
+.detail-grid aside h2 { font-size: 18px }
+.topics li { display: flex; border-bottom: 1px solid #edf0f4; padding: 11px 0; gap: 14px; line-height: 1.6 }
+.topics li:last-child { border: none; padding-bottom: 0 }
+.topics b { color: var(--accent); min-width: 45px; font-variant-numeric: tabular-nums }
+.features { margin-top: 22px }
+.features ul { columns: 2; margin-top: 12px; list-style: disc; padding-left: 20px; column-gap: 40px; font-size: 14px }
+.features li { break-inside: avoid; padding: 3px 0 }
+.features li::marker { color: var(--accent) }
+.pager { display: grid; grid-template-columns: 1fr auto 1fr; gap: 18px; margin-top: 26px; font-weight: 700; font-size: 14px }
+.pager a { gap: 10px }
+.pager .btn { grid-column: 2; grid-row: 1 }
+.pager [rel=prev] .icon { transform: rotate(180deg) }
+.pager [rel=next] { grid-column: 3; text-align: right; justify-self: end }
+.information { padding: clamp(25px, 4vw, 60px); margin-bottom: 24px; border-top: 4px solid var(--orange) }
+.information p { max-width: 78ch; margin-top: 14px }
+.information .text-link { margin-top: 22px; font-size: 15px }
+footer { background: white; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted) }
+.footer-top { display: flex; justify-content: space-between; gap: 24px; padding: 38px 0; line-height: 2 }
+footer .brand, footer b { color: var(--ink) }
+footer nav a { display: flex; align-items: center; gap: 5px }
+.copyright { border-top: 1px solid #edf0f4; padding-block: 18px; font-size: 13px }
+
+@media (min-width: 1650px) {
+    .landscape { width: 62% }
+    .hero-copy { padding-block: 60px }
+}
+@media (max-width: 1250px) {
+    .wrap { width: 92% }
+    .hero-copy { width: 46% }
+    .landscape { width: 65%; mask-image: linear-gradient(90deg, transparent 3%, black 34%) }
+    .landscape svg { width: max(100%, 940px); left: 50%; transform: translate(-50%, -43%) }
+    .card { padding: 18px; gap: 12px }
+    #cards { gap: 16px }
+    .intro { max-width: 430px }
+}
+@media (max-width: 1100px) {
+    #cards { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .card { padding: 22px; gap: 15px }
+    .card h3 { font-size: 20px }
+    .landscape { width: 62% }
+    .landscape svg { width: 940px; left: 58%; transform: translate(-58%, -43%) }
+    .landscape img { object-position: 58% 43% }
+    .intro { font-size: 14px; max-width: 400px }
+    .hero h1 { font-size: 48px }
+    .detail-grid { grid-template-columns: 1fr 1.5fr }
+    .features ul { columns: 1 }
+    .topbar { gap: 12px }
+    #navigation { gap: 17px }
+    #navigation a { font-size: 13px }
+}
+@media (max-width: 960px) {
+    .topbar { height: 68px }
+    #navigation {
+        display: none;
+        position: absolute;
+        inset: 100% 0 auto;
+        height: auto;
+        padding: 12px 4% 20px;
+        background: white;
+        box-shadow: 0 12px 20px #172a4614;
+    }
+    #navigation.open { display: block }
+    #navigation a { height: 44px; font-size: 15px }
+    #navigation a[aria-current]::after { display: none }
+    .github { margin-left: auto }
+    #menu { display: grid; place-items: center; width: 38px; height: 38px }
+    #menu .icon { width: 25px; height: 25px }
+    .hero-copy { width: 54% }
+    .hero h1 { font-size: 44px }
+    .book-title h2 { font-size: 15px }
+    .intro { width: 95% }
+    .landscape { width: 56%; mask-image: linear-gradient(90deg, transparent 4%, black 43%) }
+    .landscape img { object-position: 77% 43% }
+    .landscape svg { left: 77%; transform: translate(-77%,-43%) }
+    .card { padding: 18px; gap: 13px }
+    .badge { width: 49px; height: 49px; border-radius: 13px }
+    .card h3 { font-size: 18px }
+    .list .card { grid-template-columns: auto 1fr auto auto; gap: 6px 16px }
+    .list .badge { grid-row: 1/3 }
+    .list .card p { grid-column: 2; grid-row: 2 }
+    .list .card-foot { grid-column: 3; grid-row: 1/3 }
+    .list .pin { grid-column: 4; grid-row: 1/3 }
+    .footer-top { flex-wrap: wrap }
+    .detail-grid { grid-template-columns: 1fr }
+}
+@media (max-width: 720px) {
+    .wrap { width: 90% }
+    .topbar { height: 64px; gap: 10px }
+    .brand { font-size: 19px; gap: 6px }
+    .brand img { width: 31px }
+    .github { font-size: 12px; gap: 6px; padding-inline: 10px; height: 35px }
+    .github .icon { width: 17px }
+    .github .icon:last-child { display: none }
+    .hero-copy { width: 100%; padding: 28px 0 0 }
+    .hero h1 { font-size: clamp(39px, 10vw, 47px) }
+    .tagline { font-size: 19px }
+    .book-title { margin: 17px 0 12px; padding-left: 10px }
+    .book-title p { font-size: 13px }
+    .intro { width: 100%; max-width: 480px; font-size: 13px; line-height: 1.65 }
+    .hero { display: flex; flex-direction: column-reverse }
+    .landscape { width: 100%; position: relative; aspect-ratio: 2.4; mask-image: linear-gradient(transparent, black 22%); margin-top: 0 }
+    .landscape svg { width: 100% }
+    .actions { margin-top: 18px; gap: 10px }
+    .btn { padding: 0 15px; gap: 8px; font-size: 13px; height: 42px }
+    #catalog { padding-block: 25px 36px }
+    #heading { font-size: 22px }
+    .catalog-heading { align-items: start; flex-direction: column; gap: 8px; margin-bottom: 12px }
+    .shelves { margin-left: -8px; gap: 4px }
+    .shelves button { font-size: 13px; padding: 0 9px; height: 34px }
+    .tools { flex-wrap: wrap; gap: 10px; margin-bottom: 16px }
+    .search { flex: 0 0 100% }
+    .filter { flex: 1; min-width: 0 }
+    .control, .views { height: 44px; font-size: 13px }
+    #cards { grid-template-columns: 1fr; gap: 14px; grid-auto-rows: auto }
+    .card h3 { font-size: 18px }
+    .card { gap: 12px }
+    .list .card { grid-template-columns: auto 1fr auto; gap: 7px 12px; padding: 15px }
+    .list .badge { width: 38px; height: 38px; grid-row: 1; border-radius: 10px }
+    .list .card p { grid-column: 1/-1; font-size: 13px }
+    .list .card-foot { grid-column: 1/-1; grid-row: 3; flex-direction: row; align-items: center }
+    .list .pin { grid-column: 3; grid-row: 1 }
+    .list h3 { font-size: 16px }
+    .status { font-size: 11px }
+    .access { font-size: 12px; gap: 5px }
+    .footer-top { flex-direction: column; padding: 28px 0; font-size: 13px }
+    .panel { padding: 20px; font-size: 14px }
+    .module-title { display: grid; grid-template-columns: 1fr auto; gap: 14px }
+    .module-title .badge { width: 60px; height: 60px; border-radius: 16px }
+    .module-title div:nth-child(2) { grid-column: 1/-1 }
+    .module-title .pin { grid-column: 2; grid-row: 1 }
+    .detail h1 { font-size: 27px }
+    .detail h2 { font-size: 18px }
+    .detail { padding-bottom: 36px }
+    .topics li { gap: 6px }
+    .pager { grid-template-columns: 1fr 1fr; font-size: 12px }
+    .pager .btn { grid-column: 1/-1; grid-row: 2; width: 100% }
+    .pager [rel=next] { grid-column: 2 }
+    .breadcrumb { font-size: 12px; padding-block: 18px }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important }
+}
+.status.available { color: #087361 }
+.status.available::before { background: #009578 }

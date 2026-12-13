@@ -1,0 +1,167 @@
+.explorer { padding-bottom: 46px; --accent: #d65109; --teal: #067666; --peach: #fff3e9 }
+.explorer-title, .explorer-title nav, .progress-label, .lesson-nav, .place, .sample-line, .quiz-progress {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+}
+.explorer-title { margin-bottom: 25px; justify-content: start; gap: 19px }
+.explorer-title .badge { height: 76px; width: 76px; border-radius: 21px }
+.explorer-title h1 { font-size: 36px; margin: 2px 0; line-height: 1.15 }
+.explorer-title p { color: var(--muted); font-size: 14px }
+.explorer-title nav { margin-left: auto; gap: 10px }
+.explorer-title .pin { background: white; border: 1px solid var(--line); align-self: center; margin: 0 }
+.workbench { display: grid; grid-template-columns: 285px minmax(0,1fr); gap: 24px; align-items: start; scroll-margin: 20px }
+.syllabus { padding: 22px 14px; position: sticky; top: 15px; font-size: 14px }
+.progress-label, .syllabus summary { padding: 0 10px }
+.progress-label span { color: var(--teal); font-weight: 700; font-size: 12px }
+.explorer progress { appearance: none; border-radius: 6px; overflow: hidden; height: 7px; background: #e9edf4; border: none; display: block }
+.explorer progress::-webkit-progress-bar { background: #e9edf4 }
+.explorer progress::-webkit-progress-value { background: var(--teal); border-radius: 6px }
+.explorer progress::-moz-progress-bar { background: var(--teal) }
+.syllabus progress { margin: 10px auto 18px; width: calc(100% - 20px) }
+.syllabus summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; padding-block: 12px; border-top: 1px solid var(--line); font-weight: 700 }
+.syllabus details[open] .icon { transform: rotate(180deg) }
+.syllabus a { display: flex; align-items: center; min-height: 43px; padding: 7px 10px; gap: 11px; border-radius: 9px; color: var(--muted); font-size: 13px; font-weight: 600 }
+.syllabus a:hover { background: #f7f9fc }
+.syllabus a span { width: 26px; font-variant-numeric: tabular-nums }
+.syllabus a[aria-current] { color: var(--rust); background: var(--peach); font-weight: 800 }
+.syllabus i { margin-left: auto; border: 1.5px solid #bfc9d5; width: 14px; height: 14px; border-radius: 100%; flex: none }
+.syllabus [aria-current] i { border: 4px solid var(--orange) }
+.syllabus .finished i { background: var(--teal); border: none; position: relative }
+.finished i::after { content: ''; position: absolute; top: 3px; left: 5px; width: 4px; height: 7px; border: solid white; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+.syllabus small { margin: 14px 10px 0; display: block }
+.explorer small { color: var(--muted); font-size: 12px }
+.lesson-panel { padding: clamp(22px, 2.6vw, 36px); min-width: 0; line-height: 1.7 }
+.lesson-panel h2 { font-size: clamp(23px, 2vw, 30px); margin: 4px 0 13px; outline: none }
+.lesson-panel h3 { margin: 24px 0 8px; font-size: 19px; letter-spacing: -.025em }
+.lesson-panel p { color: #455970; text-wrap: pretty; margin: 9px 0 14px }
+.lesson-panel .actions, .sample-line, .place { flex-wrap: wrap }
+.lesson-panel .text-link { display: inline-flex }
+.valley { position: relative; margin-top: 20px; background: #e6f0ed; border-radius: 15px 15px 0 0; overflow: hidden }
+.valley img { width: 100% }
+.valley span { position: absolute; left: 16px; bottom: 14px; padding: 5px 12px; background: #102c30d9; border-radius: 7px; font-size: 12px; font-weight: 700; color: white }
+.valley button {
+    position: absolute; transform: translate(-50%,-50%); border: 3px solid white; border-radius: 50%; background: #153c42;
+    color: white; font-size: 16px; font-weight: 800; width: 38px; height: 38px; box-shadow: 0 2px 8px #13242c73;
+}
+.valley button:hover, .valley button[aria-pressed=true] { background: #e9580c; box-shadow: 0 0 0 7px #ffffff63, 0 3px 6px #13242c52 }
+.valley button:nth-of-type(1) { left: 15%; top: 32% }
+.valley button:nth-of-type(2) { left: 51%; top: 63% }
+.valley button:nth-of-type(3) { left: 83%; top: 37% }
+.place { padding: 15px 20px; background: #f5faf9; border: 1px solid #dcebe7; border-radius: 0 0 14px 14px; margin-bottom: 8px }
+.place h3 { font-size: 17px; margin: 0 }
+.place p { font-size: 13px; margin: 4px 0 0 }
+.lesson-panel details { border-top: 1px solid var(--line); margin-top: 20px; font-size: 14px }
+.lesson-panel summary { cursor: pointer; padding: 14px 0 0; font-weight: 700 }
+.lesson-panel summary::marker { color: var(--accent) }
+.feature-list { columns: 2; margin-top: 13px }
+.feature-list a { color: var(--teal); font-weight: 600; line-height: 2.3 }
+.feature-list a:hover { text-decoration: underline }
+.lesson-nav { margin-top: 28px; padding-top: 21px; border-top: 1px solid var(--line); justify-content: end }
+#back-step { margin-right: auto }
+#back-step .icon { transform: rotate(180deg) }
+#complete-step[aria-pressed=true] { color: var(--teal); background: #f0faf7 }
+.choices, .branches { display: flex; flex-wrap: wrap; gap: 9px; margin: 22px 0 }
+.choices button, .branches a { padding: 10px 16px; font-size: 14px; font-weight: 700; border-radius: 10px; border: 1px solid var(--line); color: var(--muted) }
+.choices button:hover, .branches a:hover { background: var(--peach); color: var(--rust) }
+.choices [aria-pressed=true] { background: var(--peach); border-color: #f7803c; color: var(--rust) }
+.timeline .choices, .system .choices { gap: 0 }
+.timeline button, .system button { flex: 1; padding-inline: 5px }
+.connector { width: 25px; align-self: center; text-align: center; color: #718399; font-size: 19px }
+.timeline .connector { border-top: 2px solid #d3dae1 }
+.explanation { border: 1px solid var(--line); padding: 24px; border-radius: 14px }
+.explanation h3 { margin-top: 0; font-size: 21px }
+.example { background: #f1f8f7; border-left: 3px solid #078b76; padding: 16px 20px; margin: 20px 0; border-radius: 0 10px 10px 0; font-size: 14px }
+.example b, .correct, #safeguards output { color: var(--teal) }
+.example p { margin: 5px 0 0 }
+.branches { justify-content: center; border-top: 2px solid #beddd5; gap: 15px; margin-bottom: 0 }
+.branches a { flex: 1; display: flex; align-items: center; gap: 10px; margin-top: 20px; font-size: 12px; position: relative; padding: 12px; color: var(--teal) }
+.branches a::before { content: ''; position: absolute; height: 21px; top: -21px; left: 50%; border-left: 2px solid #beddd5 }
+.classify { display: grid; grid-template-columns: 1fr auto 76px; gap: 12px; align-items: center; padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--line) }
+.lesson-panel select, #ranking input[type=number] { display: block; border: 1px solid #cfd9e4; border-radius: 8px; padding: 8px 10px; font-size: 14px; color: var(--ink); background: white }
+.lesson-panel input { accent-color: var(--accent) }
+.classify output:not(.correct), .missed, #rank-error { color: #ac3c11 }
+.sample-line { margin-top: 21px; font-size: 14px; color: var(--teal) }
+#ranking { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 20px 0 }
+#ranking fieldset { padding: 14px 18px 18px; border: 1px solid var(--line); border-radius: 13px; min-width: 0 }
+.lesson-panel legend { padding: 0 6px; font-weight: 700 }
+#ranking label { font-weight: 600; font-size: 14px; display: block; margin-bottom: 11px }
+#ranking input { width: 100%; min-width: 0; margin-top: 4px }
+#ranking .weight { display: grid; grid-template-columns: 95px 1fr 20px; gap: 8px; align-items: center; margin-bottom: 24px }
+#ranking .actions { grid-column: 1/-1; margin: 0 }
+.lesson-panel button:disabled { cursor: default; opacity: .48 }
+#rank-results { padding: 20px; background: #f7fafc; border-radius: 13px; font-size: 14px }
+#rank-title { margin-top: 0 }
+#ranking-bars details { border: none; margin: 13px 0 }
+#ranking-bars summary { padding: 4px 0 12px; background: linear-gradient(to right, #0b8776 var(--score), #e1e9ef var(--score)) bottom/100% 6px no-repeat }
+#ranking-bars b { float: right; color: var(--teal) }
+#comparison { font-weight: 700 }
+.table-wrap, .lesson-panel pre { overflow-x: auto; margin-block: 16px }
+.lesson-panel table { width: 100%; text-align: left; font-size: 13px }
+.lesson-panel :is(td,th) { border-bottom: 1px solid var(--line); padding: 8px; white-space: nowrap }
+.lesson-panel pre { font-size: 12px; background: #172940; color: white; padding: 17px; border-radius: 9px }
+.trend figcaption { font-weight: 700; font-size: 16px }
+.histogram { display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); margin: 20px 0 12px }
+.histogram > div { text-align: center; font-size: 13px; font-weight: 700 }
+.histogram button { width: 100%; display: flex; flex-direction: column; justify-content: end; align-items: center; height: 230px; padding-top: 30px; background-origin: content-box; background-clip: content-box; border-bottom: 1px solid #a6b4c4; background-image: repeating-linear-gradient(0deg, #edf2f6, #edf2f6 1px, transparent 1px, transparent 25%) }
+.histogram button span { height: var(--height); background: var(--teal); width: 65%; border-radius: 5px 5px 0 0; flex-shrink: 0 }
+.histogram button:is(:hover,[aria-pressed=true]) span { background: var(--orange) }
+.histogram button[aria-pressed=true] { color: var(--rust) }
+.quiz-progress { font-size: 14px; color: var(--teal); margin: 24px 0 14px }
+.quiz-progress progress { width: 52% }
+#quiz legend { padding: 0; margin-bottom: 8px }
+#quiz label, #safeguards label { display: flex; align-items: center; gap: 11px; margin: 10px 0; padding: 13px 15px; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; font-size: 14px }
+#quiz label:has(:checked), #safeguards label:has(:checked) { border-color: #ffae7b; background: var(--peach) }
+#review article { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; break-inside: avoid }
+#review h4 { font-weight: 700; font-size: 16px }
+#review .correct { color: var(--teal) }
+#review .missed { color: var(--rust) }
+@media(max-width: 1050px) {
+    .workbench { grid-template-columns: 265px minmax(0,1fr); gap: 16px }
+    #ranking { grid-template-columns: 1fr }
+}
+@media(max-width: 900px) {
+    .workbench { grid-template-columns: minmax(0,1fr); scroll-margin: 8px }
+    .syllabus { position: static; padding: 13px }
+    .syllabus progress { margin-bottom: 10px }
+    .syllabus summary { padding-block: 7px 0 }
+    .syllabus details:not([open]) + small { display: none }
+    .explorer-title p { font-size: 13px }
+    .explorer-title .badge { width: 58px; height: 58px }
+}
+@media(max-width: 720px) {
+    .explorer-title { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; margin-bottom: 16px }
+    .explorer-title h1 { font-size: 26px }
+    .explorer-title .chapter { font-size: 10px }
+    .explorer-title nav { grid-column: 1/-1; width: 100%; margin-top: 3px }
+    .explorer-title .btn { flex: 1 }
+    .lesson-panel { padding: 18px; font-size: 14px }
+    .lesson-panel h2 { font-size: 22px }
+    .valley button { width: 30px; height: 30px; font-size: 13px; border-width: 2px }
+    .valley span { bottom: 5px; left: 6px; padding: 2px 6px; font-size: 10px }
+    .place { padding: 12px; gap: 7px }
+    .lesson-nav { flex-wrap: wrap; gap: 9px }
+    .lesson-nav .btn { font-size: 12px; padding: 0 11px }
+    #back-step { width: 100% }
+    .feature-list { columns: 1 }
+    .explanation, #rank-results { padding: 14px }
+    .choices button { padding: 8px; font-size: 12px }
+    .timeline button { padding-inline: 3px }
+    .timeline .connector { width: 6px }
+    .system .choices { flex-direction: column }
+    .system .connector { transform: rotate(90deg); line-height: 1.15 }
+    .classify { display: block }
+    .classify select { margin-block: 9px }
+    .histogram small { font-size: 10px }
+    .histogram button { font-size: 11px }
+    .branches a { flex-basis: 100%; margin-top: 0 }
+    .branches { border: 0; gap: 6px }
+    .branches a::before { display: none }
+    .lesson-panel .actions { gap: 8px }
+    .lesson-panel .btn { padding-inline: 10px }
+}
+@media print {
+    header, footer, .breadcrumb, .syllabus, .pager, .lesson-nav, .explorer-title nav, .pin, .actions, .sample-line a, #notice, .choices { display: none !important }
+    .workbench, #ranking { display: block }
+    .lesson-panel { padding: 0; box-shadow: none; border: 0 }
+    .explorer { width: 100%; print-color-adjust: exact; -webkit-print-color-adjust: exact }
+    .explorer details, fieldset, .trend { break-inside: avoid }
+}
