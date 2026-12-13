@@ -200,7 +200,11 @@ async function start({ default: lab }) {
             byId('result').scrollIntoView({ block: 'start' });
     });
     form.addEventListener('input', invalidate);
-    form.addEventListener('reset', () => queueMicrotask(() => lesson(false)));
+    form.addEventListener('reset', () => {
+        invalidate();
+        // Native reset restores defaults after dispatching this event.
+        setTimeout(() => lesson(false), 0);
+    });
     window.addEventListener('hashchange', () => lesson(true));
     links.forEach((link) =>
         link.addEventListener('click', () => {
