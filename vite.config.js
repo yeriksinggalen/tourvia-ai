@@ -4,9 +4,11 @@ import { bunny } from 'laravel-vite-plugin/fonts';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+    // Let native imports resolve shared chunks relative to both Laravel and the Pages subpath.
+    build: { modulePreload: false },
     plugins: [
         laravel({
-            input: ['resources/css/app.css', 'resources/js/app.js', 'resources/js/explorer.js'],
+            input: ['resources/css/app.css', 'resources/js/app.js', 'resources/js/explorer.js', 'resources/js/lab.js'],
             refresh: true,
             fonts: [
                 bunny('Plus Jakarta Sans', {

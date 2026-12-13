@@ -4,7 +4,7 @@
         3 => ['timeline', 'Pilih tahun untuk menelusuri lima peristiwa dalam sejarah AI. Contoh wisata di bawah setiap peristiwa merupakan ilustrasi penerapan.'],
         4 => ['paradigms', 'Bandingkan tiga pendekatan untuk memilih atraksi, lalu klasifikasikan contoh di bawahnya.'],
         5 => ['system', 'Ikuti arus informasi dari calon pengunjung hingga pengelola. Pilih satu tahap untuk melihat peran pelaku dan data yang dibutuhkan.'],
-        7 => ['fields', 'Pilih kelompok masalah untuk menelusuri hubungannya dengan metode dan 14 bab lanjutan. Tautan membuka pengantar tiap bab.'],
+        7 => ['fields', 'Pilih kelompok masalah untuk menelusuri hubungannya dengan metode dan 14 bab lanjutan. Tautan membuka praktikum tiap bab.'],
         9 => ['risks', 'Tinjau manfaat, risiko, dan cara mengurangi dampak setiap penerapan AI.'],
     };
 @endphp

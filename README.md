@@ -11,11 +11,28 @@ Buka tautan atau pindai kode QR melalui kamera ponsel. Gunakan peramban dengan J
 
 Tourism Intelligence Platform mendampingi buku referensi *Kecerdasan Artifisial dalam Pariwisata* dengan subjudul *Konsep, Metode, dan Implementasi* karya Dr. Yerik Afrianto Singgalen, M.Si., M.Kom. Buku ini direncanakan terbit pada 2027.
 
-Portal dapat digunakan tanpa akun untuk menelusuri 15 bab dan 164 subbab. Setiap aplikasi memuat tujuan, pertanyaan pengantar, peta materi, dan rencana fitur. AI Explorer menyediakan simulasi dan evaluasi Bab 1. Bab 2–15 masih berupa pengantar. Lembah Puspa adalah studi kasus simulasi.
+Portal dapat digunakan tanpa akun untuk menelusuri 15 bab dan 164 subbab. Setiap aplikasi memuat tujuan, pertanyaan pengantar, peta materi, dan rencana fitur. AI Explorer menyediakan simulasi dan evaluasi Bab 1. Bab 2–15 menyediakan 154 latihan terarah dengan parameter dan hasil perhitungan di peramban. Lembah Puspa adalah studi kasus simulasi.
 
 ## Versi untuk pembaca
 
-GitHub Pages menyajikan halaman yang dirender dari Blade. Pemeringkatan Bab 1 berjalan di peramban dari data simulasi yang disertakan. Favorit, progres, dan riwayat disimpan di peramban masing-masing. Versi ini tidak menjalankan PHP, MySQL, atau layanan Python. Pengembangan berikutnya yang membutuhkan komputasi server memerlukan layanan tersendiri.
+GitHub Pages menyajikan halaman yang dirender dari Blade. Pemeringkatan Bab 1 dan praktikum lanjutan berjalan di peramban dari data simulasi yang disertakan. Favorit, progres, dan riwayat disimpan di peramban masing-masing. Versi ini tidak menjalankan PHP, MySQL, atau layanan Python. Pengembangan berikutnya yang membutuhkan komputasi server memerlukan layanan tersendiri.
+
+## Praktikum Bab 2–15
+
+Buka [penilaian kesiapan](https://yeriksinggalen.github.io/tourvia-ai/applications/smart-destination/#2.6) atau [evaluasi prediksi](https://yeriksinggalen.github.io/tourvia-ai/applications/tourism-forecast/#10.8). Daftar subbab mengubah fokus latihan dan dapat memilih parameter yang relevan. Ubah nilai dan pilih **Jalankan analisis**. Unduh **Hasil JSON** untuk menyimpan parameter, keluaran dan konteks metode. Simpan juga berkas masukan asli dan revisi Git yang dipakai.
+
+| Bab | Data dan metode | Batas penggunaan |
+|---|---|---|
+| 2 | Rubrik kesiapan dan aliran laporan IoT | Penilaian mandiri dengan bobot sama |
+| 3 | CSV atau XLSX, profil, median, IQR, normalisasi dan integrasi katalog | Satu lembar nilai tanpa rumus, maksimal 1.000 baris dengan kolom id, atraksi, kunjungan. Versi asli dan bersih ada selama sesi. |
+| 4–5 | Klasifikasi, pengelompokan, bandit, regresi dan jaringan padat | 72 bulan simulasi. Filter konvolusi, gerbang rekuren dan perhatian memakai bobot tetap. Bagian padat dilatih di peramban. |
+| 6–7 | TF-IDF, ko-kemunculan, K-means, aturan warna dan komponen terhubung | Kamus terbatas dan klasifikasi warna. Tidak mengidentifikasi nama objek dari foto. |
+| 8 | Penelusuran kutipan dan pengecekan angka | Mode ekstraktif bekerja tanpa LLM. Mode generatif opsional memerlukan Prompt API dengan model yang sudah tersedia. |
+| 9–10 | Sentimen per aspek, uji klasifikasi dan peramalan satu langkah | Perhatikan label acuan dan periode pengujian. Rentang ramalan bersifat deskriptif. |
+| 11–12 | Rekomendasi hibrida, penjadwalan dan peta SVG | Masukkan GeoJSON WGS84 bertipe Point dengan properti name, red dan nir. Gunakan berkas keluaran untuk analisis GIS terpisah. |
+| 13–15 | Segmentasi kampanye, daya dukung, audit kesenjangan dan register risiko | Alat diskusi berdasarkan skenario sintetis. Draf promosi memakai templat. |
+
+Kode setiap bab ada di `resources/js/labs/<slug>.js`. `resources/js/lab.js` menangani formulir dan ekspor. Jalankan `node --test tests/labs.test.js` untuk memeriksa metode di Node 22. Berkas yang diimpor tidak dikirim ke server. JSON dapat menyertakan data masukan, termasuk gambar yang sudah diperkecil. Gunakan contoh tanpa data pribadi.
 
 ## Menjalankan portal lokal
 
@@ -54,9 +71,9 @@ flowchart LR
     Browser <--> Store[localStorage]
 ```
 
-- `routes/web.php` memetakan beranda, direktori, pengantar modul, dan halaman informasi.
+- `routes/web.php` memetakan beranda, direktori, praktikum modul, dan halaman informasi.
 - `resources/chapters.json` menyimpan judul dan subbab dalam urutan naskah. Tujuan, kategori, pertanyaan, dan fitur merupakan materi pendamping. Kunci setiap entri menjadi slug URL dan identitas di peramban.
-- `resources/views` memuat tata letak, komponen, dan templat bersama untuk halaman pengantar. SVG aplikasi dipilih berdasarkan nomor bab di `icon.blade.php`.
+- `resources/views` memuat tata letak, komponen, dan templat bersama untuk praktikum. SVG aplikasi dipilih berdasarkan nomor bab di `icon.blade.php`.
 - `resources/js/app.js` menangani pencarian, filter, riwayat, favorit, dan navigasi seluler. `resources/css/app.css` mengatur tampilan responsif.
 - `public/portal` memuat logo dan ilustrasi. Ilustrasi adalah aset visual sintetis dan bukan dokumentasi lapangan.
 

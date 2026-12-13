@@ -36,7 +36,7 @@ class PortalTest extends TestCase
     #[TestWith(['tourism-marketing-ai', 'Analitik Media Sosial Pariwisata', 'Campaign Performance', 'tourism-geoai', 'sustainable-tourism-ai'])]
     #[TestWith(['sustainable-tourism-ai', 'Pemodelan Daya Dukung Destinasi Pariwisata', 'Visitor Flow Analysis', 'tourism-marketing-ai', 'responsible-ai'])]
     #[TestWith(['responsible-ai', 'Bias Algoritma dan Keadilan Digital', 'Fairness Evaluation', 'sustainable-tourism-ai', null])]
-    public function test_chapter_introduction_shows_its_topics_planned_features_and_neighbours(
+    public function test_chapter_offers_its_topics_interactive_exercise_exports_and_neighbours(
         string $slug,
         string $topic,
         string $feature,
@@ -46,9 +46,12 @@ class PortalTest extends TestCase
         $response = $this->get('/applications/'.$slug);
 
         $response->assertOk()->assertSeeTextInOrder([
-            'Dalam pengembangan', 'Tujuan pembelajaran', 'Pertanyaan pengantar',
-            'Lembah Puspa', 'Daftar subbab', $topic, 'Rencana fitur', $feature, 'Kembali ke portal',
+            'Siap dipelajari', 'Daftar subbab', $topic, 'Tujuan pembelajaran', 'Pertanyaan pengantar',
+            'Lembah Puspa', 'Lingkup bab', $feature, 'Jalankan analisis', 'Hasil JSON', 'Tabel CSV',
+            'Metode dan keterbatasan', 'Kode sumber', 'Kembali ke portal',
         ]);
+        $response->assertDontSeeText('Dalam pengembangan')
+            ->assertSee('resources/js/labs/'.$slug.'.js');
         $response->assertSee(url('/applications/'.$previous));
         if ($next !== null) {
             $response->assertSee(url('/applications/'.$next));

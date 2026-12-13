@@ -74,7 +74,7 @@
                     <x-bookmark :slug="$slug" :name="$item['name']" />
                     <p>{{ $item['description'] }}</p>
                     <div class="card-foot">
-                        <x-status :available="$slug === 'ai-explorer'" />
+                        <x-status :available="true" />
                         <a class="access" href="{{ route('applications.show', $slug) }}" aria-label="Buka Aplikasi {{ $item['name'] }}">
                             Buka Aplikasi @include('icon', ['icon' => 'arrow'])
                         </a>
