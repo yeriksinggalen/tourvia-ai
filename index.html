@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jelajahi 15 aplikasi pendamping buku Kecerdasan Artifisial dalam Pariwisata di TOURVIA AI.">
+    <title>Tourism Intelligence Platform · TOURVIA AI</title>
+    <link rel="icon" type="image/svg+xml" href="/tourvia-ai/portal/brand.svg">
+    <link rel="preload" as="font" href="/tourvia-ai/build/assets/plus-jakarta-sans-400-normal-Dhut76fR.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/tourvia-ai/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/tourvia-ai/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/tourvia-ai/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/tourvia-ai/build/assets/plus-jakarta-sans-800-normal-CusIZhrK.woff2" type="font/woff2" crossorigin="anonymous" />
+<style>
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-400-normal-Dhut76fR.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-400-normal-BDKaGhyp.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-800-normal-CusIZhrK.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/tourvia-ai/build/assets/plus-jakarta-sans-800-normal-BRNHt2w0.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/tourvia-ai/build/assets/app-OKt30mwT.css" /><link rel="modulepreload" as="script" href="/tourvia-ai/build/assets/app-CmrkfdG0.js" /><link rel="stylesheet" href="/tourvia-ai/build/assets/app-OKt30mwT.css" /><script type="module" src="/tourvia-ai/build/assets/app-CmrkfdG0.js"></script>    </head>
+<body>
+    <a href="#main" class="skip">Lewati navigasi</a>
+    <header>
+        <div class="wrap topbar">
+            <a class="brand" href="/tourvia-ai/">
+    <img src="/tourvia-ai/portal/brand.svg" width="40" height="44" alt="">
+    <span>TOURVIA <strong>AI</strong></span>
+</a>
+            <nav id="navigation" aria-label="Navigasi utama">
+                                    <a href="/tourvia-ai/"  aria-current="page" >Home</a>
+                                    <a href="/tourvia-ai/applications/" >Applications</a>
+                                    <a href="/tourvia-ai/datasets/" >Datasets</a>
+                                    <a href="/tourvia-ai/documentation/" >Documentation</a>
+                                    <a href="/tourvia-ai/research/" >Research</a>
+                                    <a href="/tourvia-ai/about/" >About</a>
+                            </nav>
+            <a class="github" href="https://github.com/yeriksinggalen/tourvia-ai" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.6 22.42c.58.1.79-.25.79-.56v-2.15c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a11.1 11.1 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.42.36.79 1.06.79 2.14v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .8Z"/> </svg>
+ GitHub <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M6 18 18 6M6 6h12v12"/> </svg>
+            </a>
+            <button id="menu" aria-label="Menu navigasi" aria-controls="navigation" aria-expanded="false">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 5h18M3 12h18M3 19h18"/> </svg>
+            </button>
+        </div>
+    </header>
+    <main id="main">            <section class="hero">
+            <div class="landscape" aria-hidden="true">
+    <img src="/tourvia-ai/portal/danau.webp" alt="" fetchpriority="high" width="1942" height="809">
+    <svg viewBox="0 0 960 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <g id="node">
+                <circle r="9" fill="white" fill-opacity=".4"/>
+                <circle r="5" fill="#ff751e" stroke="white" stroke-width="2"/>
+            </g>
+            <g id="pin">
+                <path d="M0 0Q-16-16-16-25a16 16 0 1 1 32 0Q16-16 0 0Z" fill="#ff6a17" stroke="white" stroke-width="2"/>
+                <circle cy="-25" r="6" fill="white"/>
+            </g>
+        </defs>
+        <g stroke="#ff873e" stroke-width="1.3" stroke-linecap="round" opacity=".8">
+            <path d="M170 110h58l30-30h39l32 32h52l50-50h93m-142 50 33-2 31-31h40"/>
+            <path d="M197 190h36l39-39h32m-11-96h25l26 26v28m-169 154h45l44-44h30l34-34v-40"/>
+            <path d="M221 95h-18m52-30 6-6h12m77 41V66l29-29h23" opacity=".65"/>
+        </g>
+        <g stroke="white" stroke-width="1.4" opacity=".88">
+            <path d="M337 121h70l37 37h66l42-42h43M372 133l64 64h22l57-57h32M288 241h48l59-59h26m290 49 45-45h54l30-30h54"/>
+            <path d="M584 307h73l20 20h38l28 28h63M290 286h55l24 24h76l60 60h66m-107-46h59l30-30h53"/>
+        </g>
+                    <use href="#node" x="228" y="110"/>
+                    <use href="#node" x="170" y="110"/>
+                    <use href="#node" x="293" y="55"/>
+                    <use href="#node" x="402" y="37"/>
+                    <use href="#node" x="524" y="62"/>
+                    <use href="#node" x="486" y="79"/>
+                    <use href="#node" x="197" y="190"/>
+                    <use href="#node" x="264" y="219"/>
+                    <use href="#node" x="395" y="182"/>
+                    <use href="#node" x="444" y="158"/>
+                    <use href="#node" x="547" y="140"/>
+                    <use href="#node" x="810" y="186"/>
+                    <use href="#node" x="894" y="156"/>
+                    <use href="#node" x="369" y="310"/>
+                    <use href="#node" x="523" y="324"/>
+                    <use href="#node" x="657" y="307"/>
+                    <use href="#node" x="806" y="355"/>
+                    <use href="#node" x="571" y="370"/>
+                <use href="#pin" transform="translate(551 117) scale(.9)"/>
+        <use href="#pin" transform="translate(779 187) scale(.76)"/>
+        <use href="#pin" transform="translate(298 257) scale(.72)"/>
+        <g transform="translate(334 122)" class="chip">
+            <rect x="-28" y="-28" width="56" height="56" rx="13" fill="white" stroke="#ff7a23" stroke-width="2"/>
+            <g stroke="#ff731a" stroke-width="2.2" stroke-linecap="round">
+                                    <path transform="rotate(0)" d="M-14-28v-6M0-28v-6M14-28v-6"/>
+                                    <path transform="rotate(90)" d="M-14-28v-6M0-28v-6M14-28v-6"/>
+                                    <path transform="rotate(180)" d="M-14-28v-6M0-28v-6M14-28v-6"/>
+                                    <path transform="rotate(270)" d="M-14-28v-6M0-28v-6M14-28v-6"/>
+                                <rect x="-20" y="-20" width="40" height="40" rx="6"/>
+                <path d="m-12 8 6-16h2L2 8m-11-5h9M10-8V8" stroke-width="3"/>
+            </g>
+        </g>
+    </svg>
+</div>
+            <div class="wrap">
+                <div class="hero-copy">
+                    <h1>TOURVIA <strong>AI</strong></h1>
+                    <p class="tagline">Tourism Intelligence Platform</p>
+                    <div class="book-title">
+                        <h2>Kecerdasan Artifisial dalam Pariwisata</h2>
+                        <p>Konsep, Metode, dan Implementasi</p>
+                    </div>
+                    <p class="intro">Platform pendamping buku untuk mengeksplorasi konsep, simulasi, dan implementasi kecerdasan artifisial dalam pariwisata.</p>
+                    <div class="actions">
+                        <a class="btn primary" href="#catalog"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/> </svg>
+ Jelajahi Aplikasi</a>
+                        <a class="btn" href="/tourvia-ai/documentation/"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/> </svg>
+ Panduan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    <section id="catalog" class="wrap" aria-labelledby="heading">
+        <div class="catalog-heading">
+            <div class="flex items-center gap-3">
+                                    <h2 id="heading">Direktori Aplikasi</h2>
+                                <output id="count" aria-live="polite" aria-label="Jumlah aplikasi">15</output>
+            </div>
+            <div class="shelves" role="group" aria-label="Koleksi aplikasi">
+                <button data-shelf="pins" aria-pressed="false"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+ Favorit</button>
+                <button data-shelf="recent" aria-pressed="false"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 4v5h5M3 9a9 9 0 1 1 .3 7M12 7v5l3 2"/> </svg>
+ Terakhir Dibuka</button>
+            </div>
+        </div>
+        <div class="tools">
+            <label class="control search">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/> </svg>
+                <input id="query" type="search" aria-label="Cari aplikasi, bab, atau subbab" placeholder="Cari aplikasi, bab, atau subbab..." maxlength="120" autocomplete="off">
+            </label>
+            <label class="control filter">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/> </svg>
+                <select id="category" aria-label="Filter kategori">
+                    <option value="">Semua Kategori</option>
+                                            <option>Landasan &amp; Data</option>
+                                            <option>Metode AI</option>
+                                            <option>Analisis &amp; Prediksi</option>
+                                            <option>Manajemen &amp; Tata Kelola</option>
+                                    </select>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="m6 9 6 6 6-6"/> </svg>
+            </label>
+            <div class="views" role="group" aria-label="Tampilan">
+                                    <button aria-label="Kisi" title="Kisi" data-view="grid" aria-pressed="true">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/> </svg>
+                    </button>
+                                    <button aria-label="Daftar" title="Daftar" data-view="list" aria-pressed="false">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/> </svg>
+                    </button>
+                            </div>
+        </div>
+        <div id="cards">
+                            <article class="card orange" data-slug="ai-explorer" data-category="Landasan &amp; Data"
+                    data-search="AI Explorer Kecerdasan Artifisial dalam Pariwisata Kenali cara kerja AI dan perannya dalam perjalanan wisatawan. 1.1 Pendahuluan 1.2 Konsep dan Definisi Kecerdasan Artifisial 1.3 Sejarah dan Evolusi Kecerdasan Artifisial 1.4 Paradigma dan Klasifikasi Kecerdasan Artifisial 1.5 Konsep dan Sistem Kepariwisataan 1.6 Integrasi Kecerdasan Artifisial dalam Sistem Kepariwisataan 1.7 Peta Keilmuan Kecerdasan Artifisial dalam Pariwisata 1.8 Perkembangan Penelitian Kecerdasan Artifisial dalam Pariwisata 1.9 Peluang dan Tantangan Kecerdasan Artifisial dalam Pariwisata 1.10 Penutup AI Concept Explorer Interactive AI Timeline AI Classification AI Paradigm Explorer Tourism System Visualization AI Tourism Integration AI Knowledge Mapping Research Trend Visualization AI Opportunity and Risk Explorer Interactive Case Study Knowledge Evaluation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3a3 3 0 0 0-3 4 4 4 0 0 0-1 7 4 4 0 0 0 3 5 3 3 0 0 0 6-1V6a3 3 0 0 0-5-3ZM4 7l2 1m-3 6 3-1m0 6v-3m3-5 3-2m0 6 4-3h4m-8-5h4l2-3m-6 13h4l2 3"/><circle cx="19" cy="4" r="1.5"/><circle cx="21" cy="12" r="1.5"/><circle cx="19" cy="20" r="1.5"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 01</div>
+                        <h3>AI Explorer</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="ai-explorer" data-name="AI Explorer" aria-label="Simpan AI Explorer" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Kenali cara kerja AI dan perannya dalam perjalanan wisatawan.</p>
+                    <div class="card-foot">
+                        <span class="status available">Siap dipelajari</span>
+                        <a class="access" href="/tourvia-ai/applications/ai-explorer/" aria-label="Buka Aplikasi AI Explorer">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card teal" data-slug="smart-destination" data-category="Landasan &amp; Data"
+                    data-search="Smart Destination Transformasi Digital dan Pariwisata Cerdas Telusuri kesiapan digital destinasi dan pengalaman wisata cerdas. 2.1 Pendahuluan 2.2 Konsep dan Dimensi Transformasi Digital 2.3 Evolusi Teknologi Informasi dalam Pariwisata 2.4 Konsep Pariwisata Cerdas (Smart Tourism) 2.5 Ekosistem Pariwisata Cerdas (Smart Tourism Ecosystem) 2.6 Destinasi Pariwisata Cerdas (Smart Tourism Destination) 2.7 Pengalaman Wisata Cerdas (Smart Tourism Experience) 2.8 Internet of Things dan Infrastruktur Digital Pariwisata 2.9 Kecerdasan Artifisial dalam Transformasi Pariwisata 2.10 Penutup Digital Transformation Assessment Smart Tourism Ecosystem Smart Destination Readiness Digital Maturity Assessment Smart Tourism Experience IoT Infrastructure Simulation Destination Performance Dashboard Radar Chart Gap Analysis Strategic Recommendation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M2 21h20M4 21V10h6v11m0-12V4l6-2v19m0-8h4v8M7 13v1m0 3v1m6-11v1m0 3v1m0 3v1"/><path d="M18 6q2-2 4 0m-2 3v.1"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 02</div>
+                        <h3>Smart Destination</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="smart-destination" data-name="Smart Destination" aria-label="Simpan Smart Destination" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Telusuri kesiapan digital destinasi dan pengalaman wisata cerdas.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/smart-destination/" aria-label="Buka Aplikasi Smart Destination">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card blue" data-slug="tourism-data-hub" data-category="Landasan &amp; Data"
+                    data-search="Tourism Data Hub Ekosistem Data dan Sistem Informasi Pariwisata Pelajari sumber, kualitas, dan pengolahan data pariwisata. 3.1 Pendahuluan 3.2 Konsep Data, Informasi, dan Pengetahuan 3.3 Karakteristik dan Sumber Data Pariwisata 3.4 Klasifikasi dan Representasi Data Pariwisata 3.5 Big Data dalam Ekosistem Pariwisata 3.6 Arsitektur Sistem Informasi Pariwisata 3.7 Akuisisi dan Integrasi Data Pariwisata 3.8 Prapemrosesan dan Transformasi Data 3.9 Kualitas, Validitas, dan Reproduksibilitas Data 3.10 Penutup Dataset Management CSV dan Excel Import Data Profiling Data Dictionary Missing Value Detection Duplicate Detection Outlier Detection Data Cleaning Data Transformation Data Integration Data Quality Assessment Dataset Versioning Data Export">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <ellipse cx="12" cy="6" rx="8" ry="3.5" fill="currentColor" fill-opacity=".14"/><path d="M4 6v12c0 4.6 16 4.6 16 0V6M4 12c0 4.6 16 4.6 16 0"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 03</div>
+                        <h3>Tourism Data Hub</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-data-hub" data-name="Tourism Data Hub" aria-label="Simpan Tourism Data Hub" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Pelajari sumber, kualitas, dan pengolahan data pariwisata.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-data-hub/" aria-label="Buka Aplikasi Tourism Data Hub">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card purple" data-slug="tourism-ml-lab" data-category="Metode AI"
+                    data-search="Tourism ML Lab Pembelajaran Mesin dalam Pariwisata Bandingkan metode klasifikasi, regresi, dan pengelompokan wisatawan. 4.1 Pendahuluan 4.2 Konsep dan Landasan Matematis Machine Learning 4.3 Pembelajaran Terawasi (Supervised Learning) 4.4 Pembelajaran Tidak Terawasi (Unsupervised Learning) 4.5 Pembelajaran Semi-Terawasi (Semi-Supervised Learning) 4.6 Pembelajaran Penguatan (Reinforcement Learning) 4.7 Rekayasa dan Seleksi Fitur 4.8 Pelatihan, Validasi, dan Evaluasi Model 4.9 Studi Kasus: Pemodelan Data Pariwisata Berbasis Machine Learning 4.10 Penutup Supervised Learning Unsupervised Learning Semi-Supervised Learning Reinforcement Learning Simulation Linear Regression Logistic Regression Decision Tree Random Forest K-Nearest Neighbors Support Vector Machine K-Means Clustering Feature Engineering Feature Selection Training and Testing Confusion Matrix Model Comparison Model Evaluation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M5 6 10 4m4 0 5 2M5 18l5 2m4 0 5-2M5 7l5 4m4 0 5-4M5 17l5-4m4 0 5 4M12 6v4m0 4v4"/><circle cx="4" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="20" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="20" cy="18" r="2"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 04</div>
+                        <h3>Tourism ML Lab</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-ml-lab" data-name="Tourism ML Lab" aria-label="Simpan Tourism ML Lab" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Bandingkan metode klasifikasi, regresi, dan pengelompokan wisatawan.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-ml-lab/" aria-label="Buka Aplikasi Tourism ML Lab">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card rose" data-slug="deep-learning-lab" data-category="Metode AI"
+                    data-search="Deep Learning Lab Pembelajaran Mendalam dalam Pariwisata Jelajahi jaringan saraf dan cara model belajar dari data wisata. 5.1 Pendahuluan 5.2 Konsep dan Landasan Matematis Deep Learning 5.3 Jaringan Saraf Tiruan (Artificial Neural Network) 5.4 Fungsi Aktivasi, Fungsi Kerugian, dan Optimasi 5.5 Convolutional Neural Network (CNN) 5.6 Recurrent Neural Network (RNN) 5.7 Long Short-Term Memory (LSTM) 5.8 Arsitektur Transformer 5.9 Studi Kasus: Pemodelan Data Pariwisata Berbasis Deep Learning 5.10 Penutup Artificial Neural Network Interactive Neural Network Visualization Activation Function Loss Function Optimizer CNN RNN LSTM Transformer Training Simulation Epoch Configuration Learning Rate Configuration Training and Validation Curve Model Evaluation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 05</div>
+                        <h3>Deep Learning Lab</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="deep-learning-lab" data-name="Deep Learning Lab" aria-label="Simpan Deep Learning Lab" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Jelajahi jaringan saraf dan cara model belajar dari data wisata.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/deep-learning-lab/" aria-label="Buka Aplikasi Deep Learning Lab">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card cyan" data-slug="tourism-nlp" data-category="Metode AI"
+                    data-search="Tourism NLP Pemrosesan Bahasa Alami dalam Pariwisata Temukan pola bahasa dan topik dalam ulasan wisatawan. 6.1 Pendahuluan 6.2 Konsep dan Landasan Natural Language Processing 6.3 Karakteristik Data Tekstual Pariwisata 6.4 Prapemrosesan Data Tekstual 6.5 Representasi dan Ekstraksi Fitur Teks 6.6 Bag of Words dan Term Frequency-Inverse Document Frequency 6.7 Word Embedding dan Representasi Kontekstual 6.8 Pemodelan Topik dan Pengenalan Entitas 6.9 Studi Kasus: Identifikasi Topik dalam Ulasan Wisatawan 6.10 Penutup Text Dataset Management Text Cleaning Case Folding Tokenization Stopword Removal Stemming Lemmatization N-Gram Bag of Words TF-IDF Word Embedding Topic Modeling Named Entity Recognition Word Cloud Tourism Review Analysis">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M6 4h12q3 0 3 3v8q0 3-3 3h-8l-6 4v-5q-2-1-2-3V8q0-4 4-4Z"/><path d="M6 11h.1M9 9v4m3-6v8m3-6v4m3-2h.1"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 06</div>
+                        <h3>Tourism NLP</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-nlp" data-name="Tourism NLP" aria-label="Simpan Tourism NLP" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Temukan pola bahasa dan topik dalam ulasan wisatawan.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-nlp/" aria-label="Buka Aplikasi Tourism NLP">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card indigo" data-slug="tourism-vision" data-category="Metode AI"
+                    data-search="Tourism Vision Visi Komputer dalam Pariwisata Kenali objek dan atraksi wisata melalui analisis citra digital. 7.1 Pendahuluan 7.2 Konsep dan Landasan Computer Vision 7.3 Karakteristik dan Representasi Data Visual Pariwisata 7.4 Prapemrosesan dan Augmentasi Citra Digital 7.5 Klasifikasi Citra (Image Classification) 7.6 Deteksi Objek (Object Detection) 7.7 Segmentasi Citra (Image Segmentation) 7.8 Ekstraksi Fitur dan Evaluasi Model Visual 7.9 Studi Kasus: Identifikasi Objek dan Atraksi Pariwisata 7.10 Penutup Image Dataset Image Upload Image Preprocessing Image Augmentation Image Classification Object Detection Image Segmentation Feature Extraction Tourism Attraction Recognition Prediction Confidence Model Evaluation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5M2 12Q12 0 22 12 12 24 2 12Z"/><circle cx="12" cy="12" r="3"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 07</div>
+                        <h3>Tourism Vision</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-vision" data-name="Tourism Vision" aria-label="Simpan Tourism Vision" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Kenali objek dan atraksi wisata melalui analisis citra digital.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-vision/" aria-label="Buka Aplikasi Tourism Vision">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card amber" data-slug="generative-tourism-ai" data-category="Metode AI"
+                    data-search="Generative Tourism AI Kecerdasan Artifisial Generatif dalam Pariwisata Pelajari penyusunan instruksi dan evaluasi jawaban asisten wisata. 8.1 Pendahuluan 8.2 Konsep dan Karakteristik Kecerdasan Artifisial Generatif 8.3 Model Bahasa Besar (Large Language Models) 8.4 Generative Adversarial Networks dan Diffusion Models 8.5 Rekayasa Instruksi (Prompt Engineering) 8.6 Retrieval-Augmented Generation (RAG) 8.7 Agen Kecerdasan Artifisial dan Agentic AI 8.8 Kecerdasan Artifisial Multimodal 8.9 Validitas dan Reliabilitas Keluaran Model Generatif 8.10 Studi Kasus: Kecerdasan Artifisial Generatif dalam Pariwisata 8.11 Penutup AI Tourism Assistant Large Language Model Prompt Engineering Playground Prompt Comparison Retrieval-Augmented Generation Tourism Knowledge Base Document Retrieval AI Agent Simulation Multimodal AI Response Evaluation Hallucination Evaluation Source Attribution">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M10 3q1 9 9 10-8 1-9 9-1-8-8-9 7-1 8-10ZM19 2v6m-3-3h6m-3 12v4m-2-2h4"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 08</div>
+                        <h3>Generative Tourism AI</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="generative-tourism-ai" data-name="Generative Tourism AI" aria-label="Simpan Generative Tourism AI" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Pelajari penyusunan instruksi dan evaluasi jawaban asisten wisata.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/generative-tourism-ai/" aria-label="Buka Aplikasi Generative Tourism AI">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card pink" data-slug="tourism-sentiment" data-category="Analisis &amp; Prediksi"
+                    data-search="Tourism Sentiment Analisis Sentimen dan Pengalaman Wisatawan Telusuri sentimen wisatawan terhadap setiap aspek layanan. 9.1 Pendahuluan 9.2 Konsep Persepsi, Pengalaman, dan Kepuasan Wisatawan 9.3 Electronic Word of Mouth dalam Pariwisata 9.4 Karakteristik Ulasan dan Opini Wisatawan 9.5 Analisis Sentimen Berbasis Leksikon 9.6 Analisis Sentimen Berbasis Machine Learning 9.7 Analisis Sentimen Berbasis Deep Learning 9.8 Analisis Sentimen Berbasis Aspek (Aspect-Based Sentiment Analysis) 9.9 Evaluasi dan Komparasi Model Analisis Sentimen 9.10 Studi Kasus: Analisis Sentimen Wisatawan 9.11 Implikasi Analisis Sentimen terhadap Pengelolaan Destinasi 9.12 Penutup Tourism Review Dataset Lexicon-Based Sentiment Analysis Machine Learning Sentiment Analysis Deep Learning Sentiment Analysis Aspect-Based Sentiment Analysis Positive, Negative and Neutral Classification Sentiment Distribution Aspect Comparison Model Comparison Tourism Experience Dashboard Destination Management Insights">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M21 12a9 9 0 0 1-12 8l-6 1 1-6a9 9 0 1 1 17-3Z M8 14q4 5 8 0M9 10v-.5m6 0v.5"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 09</div>
+                        <h3>Tourism Sentiment</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-sentiment" data-name="Tourism Sentiment" aria-label="Simpan Tourism Sentiment" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Telusuri sentimen wisatawan terhadap setiap aspek layanan.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-sentiment/" aria-label="Buka Aplikasi Tourism Sentiment">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card sky" data-slug="tourism-forecast" data-category="Analisis &amp; Prediksi"
+                    data-search="Tourism Forecast Pemodelan Prediktif Permintaan Pariwisata Bandingkan model prediksi kunjungan dan pola permintaan musiman. 10.1 Pendahuluan 10.2 Konsep dan Karakteristik Permintaan Pariwisata 10.3 Faktor Determinan Permintaan dan Kunjungan Wisatawan 10.4 Karakteristik Data Deret Waktu Pariwisata 10.5 Model Statistik dalam Prediksi Permintaan Pariwisata 10.6 Model Machine Learning dalam Prediksi Permintaan Pariwisata 10.7 Model Deep Learning dalam Prediksi Permintaan Pariwisata 10.8 Evaluasi dan Komparasi Model Prediktif 10.9 Studi Kasus: Prediksi Kunjungan Wisatawan 10.10 Implikasi Pemodelan Prediktif terhadap Perencanaan Pariwisata 10.11 Penutup Time Series Dataset Tourist Arrival Visualization Trend Analysis Seasonality Analysis Moving Average Exponential Smoothing ARIMA SARIMA Machine Learning Forecasting LSTM Forecasting Forecast Comparison MAE RMSE MAPE Forecast Interval Tourism Demand Planning">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 3v18h18M6 14l5-5 4 3 6-8m-5 0h5v5M8 18v-1m5 1v-3m5 3v-5"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 10</div>
+                        <h3>Tourism Forecast</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-forecast" data-name="Tourism Forecast" aria-label="Simpan Tourism Forecast" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Bandingkan model prediksi kunjungan dan pola permintaan musiman.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-forecast/" aria-label="Buka Aplikasi Tourism Forecast">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card violet" data-slug="travel-recommender" data-category="Analisis &amp; Prediksi"
+                    data-search="Travel Recommender Sistem Rekomendasi dan Personalisasi Pariwisata Susun rekomendasi destinasi berdasarkan minat dan konteks perjalanan. 11.1 Pendahuluan 11.2 Perilaku dan Pengambilan Keputusan Wisatawan 11.3 Konsep dan Arsitektur Sistem Rekomendasi 11.4 Sistem Rekomendasi Berbasis Konten (Content-Based Filtering) 11.5 Sistem Rekomendasi Kolaboratif (Collaborative Filtering) 11.6 Sistem Rekomendasi Hibrida (Hybrid Recommender Systems) 11.7 Sistem Rekomendasi Berbasis Konteks (Context-Aware Recommender Systems) 11.8 Personalisasi Pengalaman dan Itinerari Wisatawan 11.9 Evaluasi Efektivitas Sistem Rekomendasi 11.10 Studi Kasus: Sistem Rekomendasi Destinasi Pariwisata 11.11 Penutup Tourist Preference Profiling Tourism Destination Catalog Content-Based Filtering Collaborative Filtering Hybrid Recommendation Context-Aware Recommendation Similarity Matrix Personalized Recommendation Travel Itinerary Budget Configuration Recommendation Evaluation Precision@K Recall@K NDCG">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15m8-12v15"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 11</div>
+                        <h3>Travel Recommender</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="travel-recommender" data-name="Travel Recommender" aria-label="Simpan Travel Recommender" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Susun rekomendasi destinasi berdasarkan minat dan konteks perjalanan.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/travel-recommender/" aria-label="Buka Aplikasi Travel Recommender">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card emerald" data-slug="tourism-geoai" data-category="Analisis &amp; Prediksi"
+                    data-search="Tourism GeoAI Kecerdasan Artifisial Geospasial dalam Pariwisata Jelajahi potensi destinasi melalui peta dan data penginderaan jauh. 12.1 Pendahuluan 12.2 Konsep Ruang dan Distribusi Spasial Pariwisata 12.3 Sistem Informasi Geografis dalam Pariwisata 12.4 Penginderaan Jauh dan Karakteristik Data Geospasial 12.5 Konsep Geospatial Artificial Intelligence (GeoAI) 12.6 Analisis Spasial dan Pola Distribusi Destinasi Pariwisata 12.7 Pemodelan Data Penginderaan Jauh 12.8 Klasifikasi dan Prediksi Geospasial Berbasis Kecerdasan Artifisial 12.9 Integrasi QGIS, Python, dan Google Earth Engine 12.10 Validasi dan Evaluasi Model Geospasial 12.11 Studi Kasus: Pemodelan Potensi Spasial Destinasi Pariwisata 12.12 Implikasi GeoAI terhadap Perencanaan dan Pengembangan Destinasi 12.13 Penutup Interactive Tourism Map Leaflet Integration GeoJSON Import Vector Data Raster Data Spatial Distribution Remote Sensing NDVI Spatial Clustering Accessibility Analysis Destination Suitability Analysis Land Cover Classification Spatial Prediction QGIS Integration Google Earth Engine Integration Map Export">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <circle cx="12" cy="12" r="9.5"/><path d="M3 12h18M12 2.5Q2 12 12 21.5 22 12 12 2.5ZM5 6q7 4 14 0M5 18q7-4 14 0"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 12</div>
+                        <h3>Tourism GeoAI</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-geoai" data-name="Tourism GeoAI" aria-label="Simpan Tourism GeoAI" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Jelajahi potensi destinasi melalui peta dan data penginderaan jauh.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-geoai/" aria-label="Buka Aplikasi Tourism GeoAI">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card coral" data-slug="tourism-marketing-ai" data-category="Manajemen &amp; Tata Kelola"
+                    data-search="Tourism Marketing AI Kecerdasan Artifisial dalam Pemasaran dan Komunikasi Pariwisata Pelajari segmentasi audiens dan personalisasi promosi wisata. 13.1 Pendahuluan 13.2 Konsep Pemasaran dan Komunikasi Pariwisata 13.3 Perilaku Konsumen dalam Ekosistem Digital Pariwisata 13.4 Analitik Media Sosial Pariwisata 13.5 Segmentasi dan Pemodelan Preferensi Wisatawan 13.6 Personalisasi Pemasaran Berbasis Kecerdasan Artifisial 13.7 Asisten Virtual dan Sistem Komunikasi Cerdas 13.8 Kecerdasan Artifisial Generatif dalam Produksi Konten Pariwisata 13.9 Evaluasi Efektivitas Strategi Pemasaran Berbasis AI 13.10 Studi Kasus: Analitik Pemasaran Digital Pariwisata 13.11 Penutup Marketing Dataset Social Media Analytics Customer Segmentation Audience Profiling Preference Modeling Personalized Marketing Campaign Performance AI Content Generation Virtual Assistant Engagement Analysis Conversion Analysis Marketing Recommendation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M3 9h5l12-5v16L8 15H3ZM8 9v6l2 6H6l-2-6m18-5v4"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 13</div>
+                        <h3>Tourism Marketing AI</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="tourism-marketing-ai" data-name="Tourism Marketing AI" aria-label="Simpan Tourism Marketing AI" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Pelajari segmentasi audiens dan personalisasi promosi wisata.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/tourism-marketing-ai/" aria-label="Buka Aplikasi Tourism Marketing AI">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card green" data-slug="sustainable-tourism-ai" data-category="Manajemen &amp; Tata Kelola"
+                    data-search="Sustainable Tourism AI Kecerdasan Artifisial dalam Pariwisata Berkelanjutan Tinjau daya dukung, arus pengunjung, dan risiko kepadatan destinasi. 14.1 Pendahuluan 14.2 Konsep dan Dimensi Pariwisata Berkelanjutan 14.3 Kecerdasan Artifisial dan Tujuan Pembangunan Berkelanjutan 14.4 Pemodelan Daya Dukung Destinasi Pariwisata 14.5 Pemantauan Lingkungan Berbasis Kecerdasan Artifisial 14.6 Pemodelan Risiko dan Kerentanan Destinasi Pariwisata 14.7 Pengelolaan Arus Wisatawan dan Overtourism 14.8 Sistem Pendukung Keputusan dalam Pengelolaan Destinasi 14.9 Evaluasi Dampak Lingkungan, Sosial, dan Ekonomi 14.10 Studi Kasus: Pemodelan Keberlanjutan Destinasi Pariwisata 14.11 Implikasi Kecerdasan Artifisial terhadap Tata Kelola Pariwisata Berkelanjutan 14.12 Penutup Sustainability Dashboard Sustainable Development Goals Mapping Tourism Carrying Capacity Environmental Monitoring Visitor Flow Analysis Overtourism Detection Risk Assessment Vulnerability Mapping Economic Impact Social Impact Environmental Impact Tourism Decision Support System Scenario Simulation">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M6 18C-2 4 15 8 20 2q4 21-14 16Zm-3 4 12-12"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 14</div>
+                        <h3>Sustainable Tourism AI</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="sustainable-tourism-ai" data-name="Sustainable Tourism AI" aria-label="Simpan Sustainable Tourism AI" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Tinjau daya dukung, arus pengunjung, dan risiko kepadatan destinasi.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/sustainable-tourism-ai/" aria-label="Buka Aplikasi Sustainable Tourism AI">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                            <article class="card slate" data-slug="responsible-ai" data-category="Manajemen &amp; Tata Kelola"
+                    data-search="Responsible AI Etika, Tata Kelola, dan Masa Depan Kecerdasan Artifisial dalam Pariwisata Telaah privasi, bias algoritma, dan akuntabilitas sistem AI. 15.1 Pendahuluan 15.2 Konsep Kecerdasan Artifisial yang Bertanggung Jawab 15.3 Privasi dan Perlindungan Data Wisatawan 15.4 Bias Algoritma dan Keadilan Digital 15.5 Kecerdasan Artifisial yang Dapat Dijelaskan (Explainable Artificial Intelligence) 15.6 Transparansi dan Akuntabilitas Sistem Cerdas 15.7 Keamanan Informasi dalam Ekosistem Pariwisata Digital 15.8 Kecerdasan Artifisial yang Berpusat pada Manusia (Human-Centered AI) 15.9 Tata Kelola dan Kebijakan Kecerdasan Artifisial dalam Pariwisata 15.10 Transformasi Kompetensi Sumber Daya Manusia Pariwisata 15.11 Kesenjangan Penelitian dan Agenda Pengembangan Keilmuan 15.12 Masa Depan Kecerdasan Artifisial dalam Pariwisata 15.13 Penutup AI Governance Dashboard Data Privacy Assessment Algorithmic Bias Detection Fairness Evaluation Explainable Artificial Intelligence Feature Importance SHAP apabila sesuai Transparency Assessment Accountability Framework Information Security Assessment Human-Centered AI AI Risk Register AI Governance Audit Responsible AI Report">
+                    <div class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="m12 2 9 4q0 13-9 16Q3 19 3 6Zm-4 10 3 3 5-6"/> </svg>
+</div>
+                    <div class="summary">
+                        <div class="chapter">Bab 15</div>
+                        <h3>Responsible AI</h3>
+                    </div>
+                    <button type="button" class="pin" data-pin="responsible-ai" data-name="Responsible AI" aria-label="Simpan Responsible AI" aria-pressed="false">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M7 3h10a2 2 0 0 1 2 2v16l-7-4.7L5 21V5a2 2 0 0 1 2-2Z"/> </svg>
+</button>
+                    <p>Telaah privasi, bias algoritma, dan akuntabilitas sistem AI.</p>
+                    <div class="card-foot">
+                        <span class="status">Dalam pengembangan</span>
+                        <a class="access" href="/tourvia-ai/applications/responsible-ai/" aria-label="Buka Aplikasi Responsible AI">
+                            Buka Aplikasi <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M4 12h16m-7-7 7 7-7 7"/> </svg>
+                        </a>
+                    </div>
+                </article>
+                    </div>
+        <div id="empty" hidden>
+            <h3></h3>
+            <p></p>
+            <button class="btn" id="reset">Lihat semua aplikasi</button>
+        </div>
+    </section>
+</main>
+    <footer>
+        <div class="wrap">
+            <div class="footer-top">
+                <div>
+                    <a class="brand" href="/tourvia-ai/">
+    <img src="/tourvia-ai/portal/brand.svg" width="40" height="44" alt="">
+    <span>TOURVIA <strong>AI</strong></span>
+</a>
+                    <p>Tourism Intelligence Platform</p>
+                </div>
+                <div>
+                    <b>Kecerdasan Artifisial dalam Pariwisata</b>
+                    <p>Dr. Yerik Afrianto Singgalen, M.Si., M.Kom.</p>
+                    <p>Buku referensi · Rencana terbit 2027</p>
+                </div>
+                <nav aria-label="Tautan tambahan">
+                    <a href="/tourvia-ai/documentation/">Documentation</a>
+                    <a href="/tourvia-ai/research/#availability">Data and Software Availability</a>
+                    <a href="https://github.com/yeriksinggalen/tourvia-ai" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path d="M6 18 18 6M6 6h12v12"/> </svg>
+</a>
+                </nav>
+            </div>
+            <p class="copyright">© 2026 TOURVIA AI</p>
+        </div>
+    </footer>
+    <div id="notice" role="status"></div>
+</body>
+</html>
